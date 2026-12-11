@@ -24,6 +24,6 @@ relationships:
         - gendername
       level: Gender
     to:
-      row_security: Gender (Female)
+      row_security: Gender
     type: embedded
 type: standard
